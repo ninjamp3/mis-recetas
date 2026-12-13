@@ -313,12 +313,15 @@
 
 ## Avisos de mi panificadora
 
-Estos tiempos no vienen en el manual: se anotan al hacer cada programa.
+Panificadora SilverCrest SBB 850 E1. El manual explica los avisos en su apartado 17, «Secuencia de los programas»: el aviso ADD (añadir ingredientes) suena al final del segundo amasado, y el aviso RMV (retirar los brazos amasadores) son 10 pitidos al empezar la segunda fermentación. En el programa Normal, el ADD suena unos 5 minutos antes que el RMV.
 
-| Programa | Aviso | Tiempo restante en pantalla | Qué hacer |
-| --- | --- | --- | --- |
-| Integral | Añadir semillas u otros ingredientes, tras el primer amasado | Pendiente de anotar | Añadir semillas, frutos secos o fruta |
-| Integral | Quitar las palas de amasado | 1:48 | Sacar las palas y volver a dar forma a la masa |
+| Programa | Aviso | Tiempo restante en pantalla | Qué hacer | Origen |
+| --- | --- | --- | --- | --- |
+| 1 Normal (claro, 1000 g, 3:00 h) | ADD, añadir ingredientes | 2:00 | Añadir semillas, frutos secos o fruta | Manual |
+| 1 Normal (claro, 1000 g, 3:00 h) | RMV, quitar palas (10 pitidos) | 1:55 aprox. | Sacar las palas y volver a dar forma a la masa | Calculado del manual |
+| 3 Integral | ADD, añadir ingredientes | Hacia 1:53 (por confirmar) | Añadir semillas, frutos secos o fruta | Estimado |
+| 3 Integral | RMV, quitar palas | 1:48 | Sacar las palas y volver a dar forma a la masa | Anotado en casa |
+| 10 Masa (1:40 h) | ADD, añadir ingredientes | 1:15 | Añadir ingredientes extra | Manual |
 
 **Al quitar las palas:** hazlo rápido para que la masa no se enfríe. Mójate o enharínate las manos, saca la masa, retira las palas, vuelve a formar la bola y colócala en el centro de la cubeta. Así el pan no queda con agujeros en la base.
 
