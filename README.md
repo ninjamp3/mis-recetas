@@ -311,6 +311,19 @@
 
 # Panificadora
 
+## Avisos de mi panificadora
+
+Estos tiempos no vienen en el manual: se anotan al hacer cada programa.
+
+| Programa | Aviso | Tiempo restante en pantalla | Qué hacer |
+| --- | --- | --- | --- |
+| Integral | Añadir semillas u otros ingredientes, tras el primer amasado | Pendiente de anotar | Añadir semillas, frutos secos o fruta |
+| Integral | Quitar las palas de amasado | 1:48 | Sacar las palas y volver a dar forma a la masa |
+
+**Al quitar las palas:** hazlo rápido para que la masa no se enfríe. Mójate o enharínate las manos, saca la masa, retira las palas, vuelve a formar la bola y colócala en el centro de la cubeta. Así el pan no queda con agujeros en la base.
+
+---
+
 ## 11. Pan básico
 
 **Pan de unos 850 g** · **Programa:** pan normal/básico, tamaño 750 g–1 kg · **Tiempo:** unas 3 h
